@@ -4,6 +4,10 @@
     list-style-type: none;
 }
 
+body {
+    background: #FAF9F6;
+}
+
 .header {
     position: relative;
     display: flex;
@@ -107,6 +111,7 @@ nav ul a{
     color: #ffffff;
     width: 145px;
     height: 45px;
+    padding: 13px 24px;
 }
 
 .inp{
@@ -269,6 +274,7 @@ nav ul a{
     width: 1280px;
     height: 203px;
     background-color: #E8EBDD;
+    border-radius: 20px;
 }
 
 .aip{
@@ -483,6 +489,13 @@ nav ul a{
     color: #6E7268;
 }
 
+.ingredient-card{
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 16px;
+    width: 300px;
+    height: 530px;
+}
+
 .ingredients{
     margin-top: 40px;
     margin-left: 80px;
@@ -584,17 +597,25 @@ nav ul a{
     margin-left: 100px;
 }
 
-.ingredient-card h2,
-.recipe-steps > h2 {
+.ingredient-card h2{
     font-size: 30px;
     font-weight: 400;
     color: #252820;
+    margin-left: 17px;
+    margin-top: 22px;
 }
+
+.recipe-steps h2{
+    font-size: 30px;
+    font-weight: 400;
+    color: #252820;
+} 
 
 .ingredient-card .servings {
     margin: 20px 0;
     color: #6E7268;
     font-size: 12px;
+    margin-left: 17px;
 }
 
 .ingredient-card label {
@@ -604,6 +625,7 @@ nav ul a{
     margin: 20px 0;
     color: #252820;
     font-size: 15px;
+    margin-left: 17px;
 }
 
 .ingredient-card input {
@@ -611,29 +633,35 @@ nav ul a{
 }
 
 .recipe-tip {
-    margin-top: 18px;
-    padding: 14px;
+    box-sizing: border-box;
+    width: 265px;
+    min-height: 96px;
+    margin: 18px 0 0 17px;
+    padding: 18px 24px;
     border-radius: 10px;
     background: #E8EBDD;
     color: #526B4F;
-    font-size: 14px;
-    width: 265px;
-    height: 75px;
 }
 
 #AlittleTip{
+    margin: 0;
     font-size: 14px;
     font-weight: 700;
+    line-height: 1.2;
     color: #526B4F;
+}
+
+.recipe-tip p {
+    margin: 12px 0 0;
+    font-size: 14px;
+    line-height: 1.5;
+    color: #526B4F;
+    margin-top: 10px;
+    line-height: 1.5;
 }
 
 .recipe-steps{
     margin-top: -15px;
-}
-
-.recipe-tip p {
-    margin-top: 10px;
-    line-height: 1.5;
 }
 
 .recipe-steps > h2 {
@@ -680,15 +708,16 @@ nav ul a{
 }
 
 .Around{
-    margin-left: 80px;
+    margin: 40px 80px;
 }
 
 .Around h2{
     font-size: 32px;
     color: #252820;
+    font-weight: 400;
 }
 
-.Around p{
+.Around > p{
     margin-top: 24px;
     font-size: 16px;
     color: #6E7268;
@@ -698,5 +727,268 @@ nav ul a{
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.comment-form textarea {
+    box-sizing: border-box;
+    width: 832px;
+    height: 100px;
+    padding: 16px;
+    border: 1px solid #DDE1D8;
+    border-radius: 12px;
+    resize: vertical;
+    color: #252820;
+    font-family: inherit;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.comment-form textarea::placeholder {
+    color: #8A8E84;
+}
+
+.comment-form button {
+    height: 50px;
+    padding: 0 32px;
+    border: none;
+    border-radius: 10px;
+    background: #526B4F;
+    color: #FFFFFF;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.comment {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.comment-avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.comment-meta {
+    margin: 8px 0 12px;
+    color: #252820;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.comment-text {
+    color: #6E7268;
+    font-size: 16px;
+}
+
+@media (max-width: 700px) {
+    .Around {
+        margin: 48px 24px;
+    }
+
+    .comment-form textarea {
+        height: 140px;
+    }
+}
+
+#login{
+    gap: 96px;
+}
+
+.kitchenLOGINimg{
+    margin-top: 48px;
+}
+
+.kitchenLOGINimg h2{
+    margin-top: 24px;
+    font-size: 40px;
+    font-weight: 400;
+    color: #252820;
+}
+
+.kitchenLOGINimg p{
+    margin-top: 24px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #6E7268;
+}
+
+.gtsya{
+    font-size: 12px;
+    color: #526B4F;
+}
+
+#log h2{
+    font-size: 40px;
+    font-weight: 400;
+    color: #252820;
+}
+
+#log p{
+    margin-top: 10px;
+    font-size: 12px;
+    color: #6E7268;
+}
+
+/* Login page */
+#login {
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(40px, 8vw, 110px);
+    margin-top: 40px;
+    margin-right: 30px;
+}
+
+/* .kitchenLOGINimg {
+    flex: 1 1 520px;
+    max-width: 560px;
+    margin: 0;
+}
+
+.kitchenLOGINimg img {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 16px;
+} */
+
+#log {
+    display: flex;
+    flex: 0 1 480px;
+    flex-direction: column;
+    min-width: 0;
+    margin-top: 100px;
+}
+
+#log .gtsya {
+    margin: 0 0 12px;
+    color: #526B4F;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+}
+
+#log h2 {
+    margin: 0;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.15;
+    color: #252820;
+}
+
+#log > p:not(.gtsya) {
+    margin: 8px 0 24px;
+    color: #6E7268;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-top: 24px;
+}
+
+#log > div:not(.flex) {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+#log > div:not(.flex) label {
+    color: #252820;
+    font-size: 14px;
+}
+
+#log > div:not(.flex) input {
+    box-sizing: border-box;
+    width: 100%;
+    height: 48px;
+    padding: 0 14px;
+    border: 1px solid #DDE1D8;
+    border-radius: 9px;
+    outline-color: #526B4F;
+    background: #fff;
+    color: #252820;
+    font: inherit;
+    font-size: 15px;
+}
+
+#log > div.flex {
+    justify-content: space-between;
     gap: 12px;
+}
+
+#log > div:nth-of-type(3) {
+    margin: 0 0 24px;
+    color: #6E7268;
+    font-size: 12px;
+}
+
+#log > div.flex:first-of-type > div {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#log input[type="checkbox"] {
+    accent-color: #526B4F;
+}
+
+#log a {
+    color: #526B4F;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#log > a button {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 18px;
+    border: 0;
+    border-radius: 9px;
+    background: #526B4F;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+#log > div.flex:last-child {
+    justify-content: center;
+    gap: 6px;
+    color: #6E7268;
+    font-size: 12px;
+}
+
+#log > div.flex:last-child p {
+    margin: 0;
+    font-size: 14px;
+}
+
+@media (max-width: 700px) {
+    #login {
+        justify-content: center;
+        padding: 48px 16px;
+    }
+
+    .kitchenLOGINimg {
+        display: none;
+    }
+
+    #log {
+        flex: 1 1 auto;
+        width: 100%;
+        max-width: 480px;
+    }
+
+    #log h2 {
+        font-size: 34px;
+    }
+}
+
+.rememberME{
+    font-size: 13px;
 }
