@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <header class="header">
+        <h1>foodie.</h1>
+        <nav>
+            <ul class="flex">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="explore.html">Explore</a></li>
+                <li><a href="AI assistant.html">AI assistant</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="login.html">
+                <button class="login">Log in</button>
+            </a>
+            <button class="share-recipe">Share a recipe</button>
+        </div>
+    </header>
+
+
+   <main id="Addrecipe">
+      <form class="recipe-form">
+         <p class="form-kicker">FROM YOUR KITCHEN TO OUR TABLE</p>
+         <h2>Share something delicious.</h2>
+         <p class="form-intro">Family favorite or happy experiment? Give your recipe a home.</p>
+
+         <section class="form-section">
+            <p id="numberADDrec"><span>01</span> The basics</p>
+
+            <label class="field">
+               <span>Recipe title <b>*</b></span>
+               <input type="text" placeholder="e.g. Cinnamon-Ricotta pancakes" required>
+            </label>
+
+            <label class="field">
+               <span>A little about your recipe</span>
+               <textarea placeholder="What makes this recipe special?"></textarea>
+            </label>
+
+            <div class="photo-upload">
+               <div class="upload-icon">↥</div>
+               <h2>Give your recipe a cover photo</h2>
+               <p>Drag a photo here, or browse your device</p>
+               <input type="file" id="cover-photo" accept="image/*">
+               <label for="cover-photo" class="choose-photo">Choose photo</label>
+               <small>JPG or PNG · Up to 10 MB</small>
+               <img id="photo-preview" alt="">
+            </div>
+
+            <div class="basics-grid">
+               <label class="field">
+                  <span>Category <b>*</b></span>
+                  <select required>
+                     <option value="">Choose a category</option>
+                     <option>Breakfast</option>
+                     <option>Lunch</option>
+                     <option>Dinner</option>
+                     <option>Vegetarian</option>
+                     <option>Dessert</option>
+                  </select>
+               </label>
+
+               <label class="field">
+                  <span>Cooking time (min) <b>*</b></span>
+                  <input type="number" placeholder="e.g. 20" required>
+               </label>
+
+               <label class="field">
+                  <span>Difficulty <b>*</b></span>
+                  <select required>
+                     <option value="">Easy</option>
+                     <option>Medium</option>
+                     <option>Hard</option>
+                  </select>
+               </label>
+
+               <label class="field">
+                  <span>Servings</span>
+                  <input type="number" placeholder="e.g. 4">
+               </label>
+            </div>
+         </section>
+
+         <section class="form-section">
+            <p id="numberADDrec"> <span>02</span> Ingredients</p>
+            <p class="section-note">List everything you'll need, one ingredient at a time.</p>
+
+            <div id="ingredient-list">
+               <div class="ingredient-row">
+                  <input type="text" placeholder="400 g" aria-label="Ingredient amount">
+                  <input type="text" placeholder="rigatoni pasta" aria-label="Ingredient name">
+                  <button type="button" class="remove-row" aria-label="Remove">×</button>
+               </div>
+               <div class="ingredient-row">
+                  <input type="text" placeholder="Amount" aria-label="Ingredient amount">
+                  <input type="text" placeholder="Ingredient name" aria-label="Ingredient name">
+                  <button type="button" class="remove-row" aria-label="Remove">×</button>
+               </div>
+            </div>
+            <button type="button" id="add-ingredient" class="add-row">＋ Add ingredient</button>
+         </section>
+
+         <section class="form-section">
+            <p id="numberADDrec"> <span>03</span> Instructions</p>
+            <p class="section-note">Make it easy for someone to cook along.</p>
+
+            <div id="step-list">
+               <label class="step-row">
+                  <span>Step 1</span>
+                  <textarea placeholder="Start with the first step…"></textarea>
+               </label>
+               <label class="step-row">
+                  <span>Step 2</span>
+                  <textarea placeholder="What happens next?"></textarea>
+               </label>
+            </div>
+            <button type="button" id="add-step" class="add-row">＋ Add step</button>
+         </section>
+
+         <aside class="publish-note">
+            <strong>A recipe worth sharing</strong>
+            <p>Stay true to the ingredients and photos. It makes the recipe more useful and easier to trust.</p>
+         </aside>
+
+         <div class="form-actions">
+            <button type="button" class="save-draft">Save draft</button>
+            <button type="submit" class="publish-recipe">Publish recipe</button>
+         </div>
+      </form>
+   </main>
+    
+    <footer>
+        <div class="footer">
+            <div class="foofieFt">
+                <div>
+                    <h2 id="foodieH2">foodie.</h2>
+                    <p id="gf">Good food tastes even better when it’s shared.</p>
+                </div>
+                <div id="d2">
+                    <nav class="navFt">
+                    <ul class="flex">
+                        <li><a href="#">Explore</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="ft">
+                <p>© 2026 Foodie. Made with a little love.</p>
+            </div>
+            <div class="Privacy">
+
+                <p>Privacy policy     ·     Terms of use</p>
+            </div>
+
+        </div>
+    </footer>
+    
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>

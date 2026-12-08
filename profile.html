@@ -13,7 +13,7 @@
             <ul class="flex">
                 <li><a class="active" href="#">Home</a></li>
                 <li><a href="explore.html">Explore</a></li>
-                <li><a href="#">AI assistant</a></li>
+                <li><a href="AI assistant.html">AI assistant</a></li>
             </ul>
         </nav>
         <div class="header-actions">
@@ -24,13 +24,34 @@
         </div>
     </header>
     <main id="profile">
+        <section class="profile-header">
+            <img src="img/Portrait2 photo.png" alt="Emma Wilson" class="profile-avatar">
 
-       
+            <div class="profile-info">
+                <p class="profile-kicker">THE HOME COOK BEHIND THE RECIPES</p>
+                <h2>Emma Wilson</h2>
+                <p class="profile-contact">@emma.cooks · Portland, OR</p>
+                <p class="profile-bio">Finding joy in simple ingredients, seasonal cooking and a very full table. Sharing the recipes my family asks for <br> again and again.</p>
+                <div class="profile-stats">
+                    <p><strong>12</strong> recipes</p>
+                    <p><strong>248</strong> followers</p>
+                    <p><strong>86</strong> following</p>
+                </div>
+            </div>
+                <button class="edit-profile">Edit profile</button>
+        </section>
+
+        <nav class="profile-tabs" aria-label="Profile sections">
+            <a href="#" class="active-tab">My Recipes (12)</a>
+            <a href="#">Saved Recipes (8)</a>
+        </nav>
     
           <section class="community">
               <div>
-                  <h2>Fresh from the community</h2>
-                  <p class="flavor-label">A little inspiration for your next meal.</p>
+                  <h2>From my kitchen</h2>
+                  <a href="Addrecipe.html">
+                      <button class="flex">+ Add a recipe</button>
+                  </a>
               </div>
               <div class="community-cards">
               <article class="comm">
@@ -42,46 +63,8 @@
               </article>
     
               <article class="comm">
-                  <img src="img/Mediterranean chickpea salad.png" alt="salad">
-                      <div class="comm-category"><p>LUNCH</p><span aria-hidden="true">♡</span></div>
-                  <h2>Mediterranean chickpea salad</h2>
-                  <p id="author">By Emma Wilson</p>
-                  <p>15 min ·Easy</p>
-              </article>
-    
-              <article class="comm">
-                  <img src="img/Lemon herb salmon.png" alt="salmon">
-                      <div class="comm-category">
-                          <p>DINNER</p><span aria-hidden="true">♡</span>
-                      </div>
-                  <h2>Lemon herb salmon</h2>
-                  <p id="author">By Emma Wilson</p>
-                  <p>35 min ·Easy</p>
-              </article>
-              </div>
-          </section>
-    
-          <section class="community">
-              <div>
-                  <h2>Loved by home cooks</h2>
-                  <p class="flavor-label">The recipes everyone keeps coming back to.</p>
-              </div>
-              <div class="community-cards">
-              <article class="comm">
-                  <img src="img/breakfast.png" alt="breakfast">
-                  <div class="comm-category">
-                      <p>BREAKFAST</p><span aria-hidden="true">♡</span>
-                  </div>
-                  <h2>Sunday morning pancakes</h2>
-                  <p id="author">By Emma Wilson</p>
-                  <p>20 min ·Easy</p>
-              </article>
-    
-              <article class="comm">
-                  <img src="img/easy.png" alt="easy">
-                  <div class="comm-category">
-                      <p>BREAKFAST</p><span aria-hidden="true">♡</span>
-                  </div>
+                  <img src="img/easy.png" alt="salad">
+                      <div class="comm-category"><p>BREAKFAST</p><span aria-hidden="true">♡</span></div>
                   <h2>The perfect avocado toast</h2>
                   <p id="author">By Emma Wilson</p>
                   <p>10 min ·Easy</p>
@@ -89,13 +72,85 @@
     
               <article class="comm">
                   <img src="img/soup.png" alt="salmon">
-                  <div class="comm-category">
-                      <p>COMFORT FOOD</p><span aria-hidden="true">♡</span>
-                  </div>
+                      <div class="comm-category">
+                          <p>COMFORT FOOD</p><span aria-hidden="true">♡</span>
+                      </div>
                   <h2>Roasted tomato soup</h2>
                   <p id="author">By Emma Wilson</p>
                   <p>40 min ·Easy</p>
               </article>
               </div>
           </section>
+    
+          <section class="community">
+              <div>
+                  <h2>Saved for later</h2>
+                  <p class="flavor-label">Good ideas for your next meal.</p>
+              </div>
+              <div class="community-cards">
+              <article class="comm">
+                  <img src="img/ve.png" alt="breakfast">
+                  <div class="comm-category">
+                      <p>LUNCH</p><span aria-hidden="true">♡</span>
+                  </div>
+                  <h2>Mediterranean chickpea salad</h2>
+                  <p id="author">By Sofia Chen</p>
+                  <p>15 min ·Easy</p>
+              </article>
+    
+              <article class="comm">
+                  <img src="img/breakfast.png" alt="easy">
+                  <div class="comm-category">
+                      <p>BREAKFAST</p><span aria-hidden="true">♡</span>
+                  </div>
+                  <h2>Sunday morning pancakes</h2>
+                  <p id="author">By Sofia Chen</p>
+                  <p>20 min ·Easy</p>
+              </article>
+    
+              <article class="comm">
+                  <img src="img/desert.png" alt="salmon">
+                  <div class="comm-category">
+                      <p>DESSERT</p><span aria-hidden="true">♡</span>
+                  </div>
+                  <h2>Brown butter cookies</h2>
+                  <p id="author">By James Oliver</p>
+                  <p>30 min ·Easy</p>
+              </article>
+              </div>
+          </section>
     </main>
+
+    <footer>
+        <div class="footer">
+            <div class="foofieFt">
+                <div>
+                    <h2 id="foodieH2">foodie.</h2>
+                    <p id="gf">Good food tastes even better when it’s shared.</p>
+                </div>
+                <div id="d2">
+                    <nav class="navFt">
+                    <ul class="flex">
+                        <li><a href="#">Explore</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="ft">
+                <p>© 2026 Foodie. Made with a little love.</p>
+            </div>
+            <div class="Privacy">
+
+                <p>Privacy policy     ·     Terms of use</p>
+            </div>
+
+        </div>
+    </footer>
+    
+
+
+    <script src="js/script.js"></script>
+</body>
+</html>
