@@ -8,10 +8,10 @@
 </head>
 <body>
     <header class="header">
-        <h1>foodie.</h1>
+        <a href="index.html">foodie.</a>
         <nav>
             <ul class="flex">
-                <li><a class="active" href="#">Home</a></li>
+                <li><a class="active" href="index.html">Home</a></li>
                 <li><a href="explore.html">Explore</a></li>
                 <li><a href="AI assistant.html">AI assistant</a></li>
             </ul>
@@ -20,7 +20,9 @@
             <a href="login.html">
                 <button class="login">My kitchen</button>
             </a>
-            <button class="share-recipe">Share a recipe</button>
+             <a href="Addrecipe.html">
+               <button class="share-recipe">Share a recipe</button>
+            </a>
         </div>
     </header>
     <main id="profile">
@@ -42,11 +44,11 @@
         </section>
 
         <nav class="profile-tabs" aria-label="Profile sections">
-            <a href="#" class="active-tab">My Recipes (12)</a>
-            <a href="#">Saved Recipes (8)</a>
+            <a href="#my-recipes" class="active-tab" aria-controls="my-recipes">My Recipes (12)</a>
+            <a href="#saved-for-later" aria-controls="saved-for-later">Saved Recipes (<span id="saved-recipe-count">0</span>)</a>
         </nav>
     
-          <section class="community">
+          <section class="community" id="my-recipes">
               <div>
                   <h2>From my kitchen</h2>
                   <a href="Addrecipe.html">
@@ -55,11 +57,13 @@
               </div>
               <div class="community-cards">
               <article class="comm">
-                  <img src="img/Lemon ricotta pasta.png" alt="lemon">
-                      <div class="comm-category"><p>VEGETARIAN</p><span aria-hidden="true">♡</span></div>
-                  <h2>Lemon ricotta pasta</h2>
-                  <p id="author">By Emma Wilson</p>
-                  <p>25 min ·Easy</p>
+                <a href="product.html">
+                    <img src="img/Lemon ricotta pasta.png" alt="lemon">
+                        <div class="comm-category"><p>VEGETARIAN</p><span aria-hidden="true">♡</span></div>
+                    <h2>Lemon ricotta pasta</h2>
+                    <p id="author">By Emma Wilson</p>
+                    <p>25 min ·Easy</p>
+                </a>
               </article>
     
               <article class="comm">
@@ -82,12 +86,12 @@
               </div>
           </section>
     
-          <section class="community">
+          <section class="community" id="saved-for-later">
               <div>
                   <h2>Saved for later</h2>
                   <p class="flavor-label">Good ideas for your next meal.</p>
               </div>
-              <div class="community-cards">
+              <div class="community-cards" id="saved-recipes-list">
               <article class="comm">
                   <img src="img/ve.png" alt="breakfast">
                   <div class="comm-category">

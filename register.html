@@ -8,10 +8,10 @@
 </head>
 <body>
     <header class="header">
-        <h1>foodie.</h1>
+        <a href="index.html">foodie.</a>
         <nav>
             <ul class="flex">
-                <li><a class="active" href="#">Home</a></li>
+                <li><a class="active" href="index.html">Home</a></li>
                 <li><a href="explore.html">Explore</a></li>
                 <li><a href="AI assistant.html">AI assistant</a></li>
             </ul>
@@ -20,7 +20,9 @@
             <a href="login.html">
                 <button class="login">Log in</button>
             </a>
-            <button class="share-recipe">Share a recipe</button>
+             <a href="Addrecipe.html">
+               <button class="share-recipe">Share a recipe</button>
+            </a>
         </div>
     </header>
 
@@ -34,40 +36,39 @@
         <p>Find your people. Share your favorites. Make something good.</p>
        </section>
 
-       <section id="log">
+       <form id="log" data-auth-form="register" novalidate>
            <p class="gtsya">PULL UP A CHAIR</p>
            <h2>Join the Foodie table.</h2>
            <p>A little inspiration is better when it’s shared.</p>
            <div>
-            <label for="Full name">Full name</label>
-            <input type="text" name="Full name" id="Full name" placeholder="Emma Wilson" >
+            <label for="full-name">Full name</label>
+            <input type="text" name="full_name" id="full-name" placeholder="Emma Wilson" autocomplete="name" required>
            </div>
            <div>
                <label for="email">Email address</label>
-               <input type="email" name="email" id="email" placeholder="you@example.com">
+               <input type="email" name="email" id="email" placeholder="you@example.com" autocomplete="email" required>
            </div>
            <div>
             <label for="password">Password</label>
-            <input type="password" name="password" id="password" placeholder="Enter your password">
+            <input type="password" name="password" id="password" placeholder="Enter your password" autocomplete="new-password" required>
             <p>Use at least 8 characters, including a number.</p>
            </div>
            <div>
             <label for="Confirmpassword">Confirm password</label>
-            <input type="password" name="Confirmpassword" id="Confirmpassword" placeholder="Re-enter your password">
+            <input type="password" name="confirm_password" id="Confirmpassword" placeholder="Re-enter your password" autocomplete="new-password" required>
            </div>
            <label class="terms-check">
-            <input type="checkbox" name="terms" required>
+            <input type="checkbox" name="terms" id="terms" required>
             <span>I agree to the Terms of use and Privacy policy.</span>
            </label>
-          <a href="profile.html">
-              <button>Create account</button>
-          </a>
+           <p class="auth-error" id="auth-error" role="alert" hidden></p>
+           <button type="submit">Create account</button>
            <div class="flex">
             <p>Already part of the table?</p>
             <a href="login.html">Log in</a>
            </div>
 
-       </section>
+       </form>
 
     </main>
    

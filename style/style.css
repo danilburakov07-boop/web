@@ -17,9 +17,11 @@ body {
     padding: 27px 80px 0;
 }
 
-h1 {
+header a{
     margin: 0;
     color: #526B4F;
+    font-size: 32px;
+    font-weight: 700;
 }
 
 .header nav {
@@ -44,6 +46,8 @@ nav ul li {
 
 nav ul a{
     color: #252820;
+    font-size: 15px;
+    font-weight: 500;
 }
 
 .header-actions button {
@@ -158,6 +162,8 @@ nav ul a{
     color: #252820;
     font-size: 32px;
     margin: 12px 0 24px;
+    font-family: lora;
+    font-weight: 400;
 }
 
 .recipe-cards {
@@ -244,9 +250,14 @@ nav ul a{
     }
 }
 
+.lovedBy{
+    font-family: lora;
+    font-weight: 400;
+}
+
 .flavor-label {
     color: #526B4F;
-    font-size: 12px;
+    font-size: 15px;
     letter-spacing: 1px;
     margin-top: 6px;
 }
@@ -256,12 +267,19 @@ nav ul a{
     color: #252820;
     font-size: 22px;
     margin: 12px 0 24px;
+    font-weight: 600;
+    font-family: 'DM Sans'
 }
 
 .comm p{
     margin-top: 20px;
     font-size: 11px;
     color: #526B4F;
+}
+
+.saved-recipes-empty {
+    color: #6E7268 !important;
+    font-size: 15px !important;
 }
 
 #author{
@@ -302,6 +320,7 @@ nav ul a{
     margin-top: 16px;
     font-size: 36px;
     color: #252820;
+    font-weight: 400;
 }
 
 .meetAi{
@@ -666,7 +685,8 @@ nav ul a{
     margin-top: -15px;
 }
 
-.recipe-steps > h2 {
+.recipe-steps > h2,
+.recipe-steps > #recipe-instructions > h2 {
     margin-bottom: 28px;
     font-size: 32px;
 }
@@ -760,6 +780,20 @@ nav ul a{
     color: #FFFFFF;
     font-size: 16px;
     cursor: pointer;
+}
+
+.recipe-feedback {
+    margin: 12px 0;
+    color: #a33e32;
+    font-size: 14px;
+}
+
+.recipe-feedback.is-success {
+    color: #526d50;
+}
+
+.recipe-feedback[hidden] {
+    display: none;
 }
 
 .comment {
@@ -956,6 +990,45 @@ nav ul a{
     color: #fff;
     font-size: 14px;
     cursor: pointer;
+}
+
+#log > button {
+    width: 100%;
+    height: 48px;
+    margin-bottom: 18px;
+    border: 0;
+    border-radius: 9px;
+    background: #526B4F;
+    color: #fff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.auth-error {
+    margin: 0 0 14px !important;
+    color: #A33E32 !important;
+    font-size: 13px !important;
+    line-height: 1.45;
+}
+
+.auth-error[hidden] {
+    display: none;
+}
+
+.terms-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 0 0 18px;
+    color: #6E7268;
+    font-size: 13px;
+}
+
+.terms-check input {
+    width: 18px;
+    height: 18px;
+    flex: 0 0 18px;
+    accent-color: #526B4F;
 }
 
 #log > div.flex:last-child {
@@ -2065,6 +2138,7 @@ nav ul a{
         margin-top: 16px;
         font-size: 38px;
         line-height: 1.35;
+
     }
 
     .everydayP {
@@ -2155,7 +2229,7 @@ nav ul a{
     }
 
     .nt {
-        margin: 32px 24px 0;
+        margin: 32px -6px 32px;
     }
 
     .next {
@@ -2344,7 +2418,8 @@ nav ul a{
         margin: 0;
     }
 
-    .recipe-steps > h2 {
+    .recipe-steps > h2,
+    .recipe-steps > #recipe-instructions > h2 {
         margin: 0 0 24px;
         font-family: 'Lora', Georgia, serif;
         font-size: 28px;
@@ -2499,6 +2574,16 @@ nav ul a{
     }
 
     #log > a button {
+        width: 100%;
+        height: 50px;
+        margin: 0 0 24px;
+        border-radius: 10px;
+        font-family: inherit;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    #log > button {
         width: 100%;
         height: 50px;
         margin: 0 0 24px;
@@ -2958,25 +3043,26 @@ nav ul a{
         font-size: 13px;
     }
 
-    .ai-food-waste {
+    .ai-food-waste{
         width: auto;
         margin: 32px 24px 0;
         padding: 24px;
         border-radius: 20px;
+        height: 222px;
     }
 
-    .ai-food-waste h2 {
+    .ai-food-waste h2{
         font-size: 24px;
         line-height: 1.45;
     }
 
-    .ai-food-waste p {
+    .ai-food-waste p{
         margin-top: 16px;
         font-size: 15px;
         line-height: 1.5;
     }
 
-    .ai-safety-note {
+    .ai-safety-note{
         margin: 32px 24px 40px;
         font-size: 12px;
         line-height: 1.5;

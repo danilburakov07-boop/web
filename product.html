@@ -8,11 +8,11 @@
 </head>
 <body>
     <header class="header">
-        <h1>foodie.</h1>
+        <a href="index.html">foodie.</a>
         <nav>
             <ul class="flex">
-                <li><a class="active" href="#">Home</a></li>
-                <li><a href="explore.html">Explore</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="explore.html">Explore</a></li>
                 <li><a href="AI assistant.html">AI assistant</a></li>
             </ul>
         </nav>
@@ -20,38 +20,40 @@
             <a href="login.html">
                 <button class="login">Log in</button>
             </a>
-            <button class="share-recipe">Share a recipe</button>
+             <a href="Addrecipe.html">
+               <button class="share-recipe">Share a recipe</button>
+            </a>
         </div>
     </header>
-    <main id="product">
+    <main id="product" data-recipe-id="1">
         <div class="evl">
             <a href="explore.html">Explore /</a>
             <a href="#">Vegetarian /</a>
-            <a href="product.html"> Lemon ricotta pasta</a>
+            <a href="product.html" id="recipe-breadcrumb-title"> Lemon ricotta pasta</a>
         </div>
 
         <div class="ingredients">
             <p>SIMPLE INGREDIENTS, SOMETHING SPECIAL</p>
-            <h2>Lemon ricotta pasta</h2>
+            <h2 id="recipe-title">Lemon ricotta pasta</h2>
             <p id="creamy">Creamy, bright and ready in 25 minutes. Your new favorite way to bring a little sunshine to the dinner table.</p>
 
             <div class="emma">
 
                 <div class="flex em">
                     <img src="img/Portrait photo.png" alt="portrait">
-                    <p>Emma Wilson</p>
+                    <p id="recipe-author-name">Emma Wilson</p>
                     <p>·  4.9 (48 reviews)</p>
                 </div>
 
                 <div class="flex but">
-                    <button class="saveRecipe">♡  Save recipe</button>
-                    <button class="share">Share</button>
+                    <button class="saveRecipe" id="save-recipe-button" type="button" aria-pressed="false">♡  Save recipe</button>
+                    <button class="share" id="share-recipe-button" type="button">Share</button>
                 </div>
             </div>
 
         </div>
 
-        <img src="img/Pastatwo photo.png" alt="pasta" class="productPasta">
+        <img src="img/Pastatwo photo.png" alt="Lemon ricotta pasta" class="productPasta" id="recipe-cover">
 
         <div class="PRtotaltime flex">
             <section class="time">
@@ -79,7 +81,7 @@
             <section class="ingredient-card">
                 <h2>Ingredients</h2>
                 <p class="servings">For 4 servings</p>
-
+                <div id="recipe-ingredients">
             <label><input type="checkbox"> 400 g rigatoni pasta</label>
             <label><input type="checkbox"> 250 g ricotta</label>
             <label><input type="checkbox"> 1 lemon, zest and juice</label>
@@ -88,6 +90,7 @@
             <label><input type="checkbox"> 40 g grated Parmesan</label>
             <label><input type="checkbox"> 2 tbsp olive oil</label>
             <label><input type="checkbox"> Salt, pepper & fresh basil</label>
+                </div>
 
             <div class="recipe-tip">
                 <h2 id="AlittleTip">A little tip</h2>
@@ -96,6 +99,7 @@
             </section>
 
             <section class="recipe-steps">
+        <div id="recipe-instructions">
         <h2>Let’s make it</h2>
 
         <article class="recipe-step">
@@ -129,6 +133,7 @@
                 <p>Divide between warm bowls. Top with fresh basil, extra Parmesan and a little more lemon zest. Serve <br> straight away.</p>
             </div>
         </article>
+        </div>
     </section>
         </div>
 
@@ -137,8 +142,10 @@
             <p>Made it? Share a tip, a twist, or a little love.</p>
             <div class="comment-form">
                 <textarea name="text" id="text" placeholder="How did it turn out in your kitchen?"></textarea>
-                <button type="button">Post comment</button>
+                <button type="button" id="post-comment-button">Post comment</button>
             </div>
+            <p class="recipe-feedback" id="recipe-feedback" role="status" hidden></p>
+            <div id="recipe-comments" aria-live="polite"></div>
             <div class="comment">
                 <img src="img/Portrait photo.png" alt="portrait" class="comment-avatar">
                 <div>
